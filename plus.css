@@ -1,0 +1,23 @@
+.container.narrow { max-width: 820px; }
+.video-help { margin: 8px 0 20px; font-size: .9rem; }
+.steps li.step-done p, .steps li.step-done h3 { text-decoration: line-through; opacity: .6; }
+.step-check { display: inline-flex; gap: 6px; align-items: center; font-size: .85rem; cursor: pointer; margin-top: 4px; }
+html.big-text { font-size: 115%; }
+.check-q { border: 0; padding: 0; margin: 0 0 18px; }
+.check-q legend { font-weight: 700; margin-bottom: 6px; padding: 0; }
+.check-q label { display: block; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; margin: 6px 0; cursor: pointer; }
+.check-q label.right { border-color: #2e7d4f; box-shadow: inset 4px 0 0 #2e7d4f; }
+.check-q label.wrong { border-color: #b3403a; box-shadow: inset 4px 0 0 #b3403a; }
+@media print {
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .tut-side, .video-container, .video-help, .pn-row, .head-actions, .done-btn, .check-panel, .tut-main > .row { display: none !important; }
+  .tut-layout { display: block !important; }
+}
+@media (max-width: 520px) {
+  .nav-wrap { column-gap: 8px; padding-left: 12px; padding-right: 12px; }
+  .nav-wrap .brand small { display: none; }
+  .head-actions { gap: 5px; }
+  .head-actions .icon-btn { min-width: 38px; padding-left: 8px; padding-right: 8px; }
+  .head-actions .search-btn { font-size: 0; }
+  .head-actions .search-btn::before { content: "\2315"; font-size: 1.1rem; }
+}

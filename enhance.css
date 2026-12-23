@@ -1,0 +1,52 @@
+/* GraphiLearn design upgrade. Loaded after style.css; delete this link to undo. */
+:root { --shadow: 0 10px 30px #1d304b14; --shadow-lg: 0 18px 40px #1d304b26; }
+[hidden] { display: none !important; }
+body { text-rendering: optimizeLegibility; }
+h1, h2, h3 { text-wrap: balance; }
+.hero { background: radial-gradient(circle at 85% 15%, #365b8366, transparent 45%), linear-gradient(120deg, #152640, #243b5a 65%, #2f5078); }
+.welcome-stage { background: radial-gradient(circle at 20% 15%, #365b8388, transparent 45%), radial-gradient(circle at 85% 85%, #d9c7a533, transparent 40%), #101d31; }
+.page-hero { padding: 56px 22px; }
+.btn { border-radius: 999px; }
+.panel, .card, .tut-card, .tool-card, .b, .tut-side, table { border-radius: 16px; box-shadow: var(--shadow); }
+.panel:hover, .card:hover, .tut-card:hover, .tool-card:hover, .b:hover { box-shadow: var(--shadow-lg); }
+.section-head h2::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 8px; border-radius: 4px; background: var(--cyan); }
+.nav-wrap { flex-wrap: wrap; }
+nav { flex-wrap: wrap; }
+nav a { padding-left: 10px; padding-right: 10px; }
+.gallery .g span { opacity: 1; transform: none; }
+/* script-powered extras */
+.progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: #d9c7a5; z-index: 40; }
+.to-top { position: fixed; right: 18px; bottom: 18px; width: 46px; height: 46px; border-radius: 50%; border: 2px solid #d9c7a5; background: #243b5a; color: #fff; font-size: 1.2rem; cursor: pointer; z-index: 30; box-shadow: var(--shadow-lg); }
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .5s ease, transform .5s ease; }
+.reveal.shown { opacity: 1; transform: none; }
+.zoomable { cursor: zoom-in; }
+.lightbox { position: fixed; inset: 0; z-index: 50; padding: 24px; background: #071022e6; border: 0; width: 100%; height: 100%; cursor: zoom-out; }
+.lightbox[open] { display: grid; place-items: center; max-width: 100%; max-height: 100%; }
+.lightbox img { max-width: 92vw; max-height: 88vh; border-radius: 10px; }
+.search { width: 100%; padding: 13px 18px; margin: 0 0 18px; font: inherit; border: 2px solid var(--line); border-radius: 999px; background: #fff; }
+.search:focus { border-color: var(--blue); outline: none; }
+.done-btn { cursor: pointer; font: inherit; font-weight: 700; margin: 0 0 18px; }
+.done-btn[aria-pressed="true"] { background: #2e7d4f; border-color: #2e7d4f; }
+.tut-side a.done::after { content: " ✓"; color: #2e7d4f; font-weight: bold; }
+/* quiz */
+.quiz-box { max-width: 760px; margin: 0 auto; }
+.bar { height: 8px; background: var(--soft); border-radius: 8px; overflow: hidden; margin: 6px 0 18px; }
+.bar i { display: block; height: 100%; background: var(--blue); transition: width .3s; }
+.choice { display: block; width: 100%; text-align: left; font: inherit; color: inherit; padding: 13px 18px; margin: 10px 0; border: 2px solid var(--line); border-radius: 12px; background: #fff; cursor: pointer; }
+.choice:hover:enabled { border-color: var(--blue); }
+.choice:disabled { cursor: default; }
+.choice.right { border-color: #2e7d4f; background: #e6f4ec; }
+.choice.wrong { border-color: #b3403a; background: #fbeae9; }
+.score { font-family: var(--disp); font-size: 3rem; margin: 6px 0; }
+/* design platforms */
+.res { display: flex; flex-direction: column; align-items: flex-start; box-shadow: var(--shadow); }
+.res .btn { margin-top: auto; }
+.add-form { display: grid; grid-template-columns: 1fr 1.5fr auto; gap: 10px; }
+.add-form input { font: inherit; padding: 11px 14px; border: 2px solid var(--line); border-radius: 10px; min-width: 0; }
+.add-form button, .remove { cursor: pointer; font: inherit; }
+.add-form button { margin: 0; }
+.remove { background: none; border: 0; color: #b3403a; padding: 0; margin-top: 10px; }
+@media (max-width: 700px) { .add-form { grid-template-columns: 1fr; } }
+@media print { header, footer, .to-top, .progress { display: none; } }
+.hero .btn:not(.btn-ghost) { background: #d9c7a5; border-color: #d9c7a5; color: #1d304b; }
+.hero .btn:not(.btn-ghost):hover { background: #eee5d6; }

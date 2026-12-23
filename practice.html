@@ -1,0 +1,75 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Practice | GraphiLearn</title>
+    <link href="style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="enhance.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="upgrade.css" />
+    <script>try{document.documentElement.dataset.theme=localStorage.getItem("gl-theme")||"light"}catch(e){}</script>
+    <script src="search-data.js" defer></script>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon-192.png" />
+    <meta name="theme-color" content="#14213a" />
+    <link rel="stylesheet" href="plus.css" />
+  </head>
+  <body class="">
+    <header>
+      <div class="nav-wrap">
+        <a class="brand" href="home.html"
+          ><img alt="Draft and Design logo" src="logo.jpg" /><span
+            >Graphi<em>Learn</em
+            ><small>LEARN • EXPLORE • CREATE</small></span
+          ></a
+        >
+        <nav>
+          <a href="home.html">Home</a><a href="photoshop.html">Photoshop</a><a href="tools.html">Tools</a
+          ><a href="tutorials.html">Tutorials</a
+          ><a href="shortcuts.html">Shortcut Keys</a
+          ><a href="help.html">Help</a><a href="about.html">About</a><a href="quiz.html">Quiz</a><a class="active" href="practice.html">Practice</a><a href="studio.html">Studio</a><a href="design.html">Design Online</a><a href="progress.html">My Progress</a>
+        </nav>
+      </div>
+    </header>
+    <section class="page-hero">
+      <div>
+        <p class="eyebrow">Flashcards and Game</p>
+        <h1>Practice</h1>
+        <p>Memorize the tools and their shortcut keys.</p>
+      </div>
+    </section>
+    <main class="container">
+      <section class="panel">
+        <h2>Tool Flashcards</h2>
+        <p class="muted" id="count"></p>
+        <button type="button" class="flash" id="card"></button>
+        <div class="row" style="margin-top:14px">
+          <button type="button" class="btn" id="got">I know this ✓</button>
+          <button type="button" class="btn" id="again">Show another</button>
+          <button type="button" class="tool" id="restart">Start over</button>
+        </div>
+      </section>
+      <section class="panel">
+        <h2>Shortcut Key Game</h2>
+        <p class="muted">10 rounds. Type on your keyboard or tap a letter.</p>
+        <h3 id="prompt">Ready?</h3>
+        <p id="feedback" role="status"></p>
+        <div class="row"><button type="button" class="btn" id="play">Start game</button></div>
+        <div class="keys" id="keys"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <strong>Graphi<em>Learn</em></strong><br />ICT 7 - ALI, KAYOH, SADANG, FRANCISCO, QUIZO, DOLOGUIN, BAW, PINCIAO<br />BTLED Information and Communication Technology 2-C
+        </div>
+      </div>
+    </footer>
+    <script src="enhance.js" defer></script>
+  <script src="practice.js" defer></script>
+    <script src="features.js" defer></script>
+    <script src="plus.js" defer></script>
+  </body>
+</html>
